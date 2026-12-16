@@ -1,7 +1,7 @@
 {
   "$schema": "https://apps.bridgething.com/schemas/catalog/v1.json",
   "schema": "catalog.v1",
-  "updated_at": "2026-12-16T08:59:15.408Z",
+  "updated_at": "2026-12-16T22:46:51.288Z",
   "repo": {
     "name": "somewhere-quiet-display",
     "description": "Somewhere Quiet - Custom ambient display for Spotify Car Thing",
@@ -18,6 +18,29 @@
       "homepage": "https://github.com/nightwing897/somewhere-quiet-display",
       "source": "https://github.com/nightwing897/somewhere-quiet-display",
       "versions": [
+        {
+          "version": "0.1.1",
+          "released_at": "2026-12-16T22:46:51.212Z",
+          "download": {
+            "url": "https://nightwing897.github.io/somewhere-quiet-display/r/01a27df0-e66e-7481-9402-8c5fed24ab08/0.1.1.zip",
+            "size": 900718,
+            "sha256": "affdc2392b066589b57e60c5886b453f54ee892bcd9800b1879d2d4fcc2a40fb"
+          },
+          "settings": {
+            "url": "https://nightwing897.github.io/somewhere-quiet-display/s/01a27df0-e66e-7481-9402-8c5fed24ab08/0.1.1.html",
+            "size": 39765,
+            "sha256": "d7cc144715377a78bafc9c5f910c327352d57a04afff45586cb8dc2dbeff7f60"
+          },
+          "permissions": [],
+          "extension": {
+            "desktop": true,
+            "permissions": [
+              "all"
+            ]
+          },
+          "min_libbridgething_version": "0.17.0",
+          "changelog": null
+        },
         {
           "version": "0.1.0",
           "released_at": "2026-12-16T08:59:15.326Z",
