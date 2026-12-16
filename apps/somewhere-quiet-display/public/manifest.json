@@ -1,0 +1,28 @@
+{
+  "id": "01a27df0-e66e-7481-9402-8c5fed24ab08",
+  "name": "somewhere-quiet-display",
+  "version": "0.1.0",
+  "description": "A minimalist ambient display featuring a digital clock, date, floating particle animations, and PC system monitoring.",
+  "settings": "settings.html",
+  "config": [
+    {
+      "type": "string",
+      "data": {
+        "key": "greeting",
+        "label": "Greeting the extension sends on connect"
+      }
+    }
+  ],
+  "permissions": [],
+  "art": {
+    "heroPx": 248,
+    "thumbPx": 96
+  },
+  "extension": {
+    "entry": "extension/desktop.mjs",
+    "permissions": [
+      "all"
+    ],
+    "api": 1
+  }
+}
