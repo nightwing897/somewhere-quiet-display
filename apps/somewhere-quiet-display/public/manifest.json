@@ -1,7 +1,7 @@
 {
   "id": "01a27df0-e66e-7481-9402-8c5fed24ab08",
   "name": "somewhere-quiet-display",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A minimalist ambient display featuring a digital clock, date, floating particle animations, and PC system monitoring.",
   "settings": "settings.html",
   "config": [
@@ -26,3 +26,4 @@
     "api": 1
   }
 }
+

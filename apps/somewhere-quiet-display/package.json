@@ -1,7 +1,7 @@
 {
   "name": "somewhere-quiet-display",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -36,3 +36,4 @@
     "vite-plugin-singlefile": "^2.3.3"
   }
 }
+
